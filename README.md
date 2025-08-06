@@ -21,4 +21,5 @@ To run the app, use the following command:
 flutter run
 ```
 
-
+##Screenshot
+<img width="568" height="1084" alt="Baraka-Flutter" src="https://github.com/user-attachments/assets/6e4a699f-5a3f-485f-93d6-baf5808c3d62" />
